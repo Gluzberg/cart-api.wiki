@@ -1,17 +1,19 @@
 # Content
 * [Authorization](#auth)
 * [Retrieve Cart](#get)
-* [Create New Cart](#post)
+* [Create Cart](#post)
 * [Delete Cart](#del)
-
+----
 # <a name="auth">Authorization</a> 
+
 All of the below calls require a Bearer Token produced [Token API](https://github.com/Gluzberg/cart-api/wiki/Token-API-Specification).
 
+----
 # API Calls 
 
 **<a name="get">Retrieve Cart</a>**
 ----
-  Retrieve Cart information
+  Retrieve Cart information by given ID
 
 * **URL**
 
@@ -50,9 +52,9 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
   Content-Type: application/json
   Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 ----
-**<a name="post">Create New Cart</a>**
+**<a name="post">Create Cart</a>**
 ----
-  Creating  a single new Cart
+  Creating new Cart with given ID
 
 * **URL**
 
@@ -91,9 +93,58 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
   Content-Type: application/json
   Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 ----
+**<a name="put">Update Cart</a>**
+----
+  Update a Cart by given ID with specified products list.
+
+* **URL**
+
+  /put/
+
+* **Method:**
+  
+  `PUT`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `id=[Guid]`
+
+* **Data Params**
+
+  _None_
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{ id : Guid, products: []" }`
+ 
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+
+  * **Code:** 400 BAD REQUEST <br />
+    **Content:** `{ "message": "MissingCart" }`
+
+* **Sample Call:** 
+  
+  ```
+  PUT /api/cart
+  Content-Type: application/json
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+
+  {
+	"cartid" : "70107471-b9a9-4825-be91-9529e73845e2",
+	"products": [ 
+		{ "productid" : "c4f4026b-719e-499d-9563-1afdefdeb5b7", "amount" : -7 } ,
+		{ "productid" : "c4f4026b-719e-499d-9563-1afdefdeb5b1", "amount" : 12 }
+	]
+  }
+----
 **<a name="del">Delete Cart</a>**
 ----
-  Delete a Cart
+  Delete a Cart by given ID
 
 * **URL**
 
