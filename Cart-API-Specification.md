@@ -1,15 +1,17 @@
 # Content
 * [Authorization](#auth)
-* [Retrieve Cart](#get)
-* [Create Cart](#post)
-* [Delete Cart](#del)
+* [API Calls](#call)
+  * [Retrieve Cart](#get)
+  * [Create Cart](#post)
+  * [Update Cart](#put)
+  * [Delete Cart](#del)
 ----
 # <a name="auth">Authorization</a> 
 
 All of the below calls require a Bearer Token produced [Token API](https://github.com/Gluzberg/cart-api/wiki/Token-API-Specification).
 
 ----
-# API Calls 
+# <a name="call">API Calls</a>
 
 **<a name="get">Retrieve Cart</a>**
 ----
