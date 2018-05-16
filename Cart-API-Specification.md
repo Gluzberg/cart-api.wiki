@@ -51,6 +51,12 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
   GET /api/cart/77107471-b9a9-4825-be91-9529e73845e2 HTTP/1.1
   Content-Type: application/json
   Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+
+* **Notes:**
+  
+  * Only products specified in the requests would be added or updated if they already exist in the cart.
+  * Products with non-positive amount would be then deleted from the cart.
+
 ----
 **<a name="post">Create Cart</a>**
 ----
