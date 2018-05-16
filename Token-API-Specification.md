@@ -30,3 +30,9 @@
   Content-Type: application/json
 
   {"username": "test_user@gmail.com", "password": "secret_password"}
+
+* **Notes:**
+  
+  * The token is valid for 24 hours. 
+  
+  * The expiration duration can be modified in the `appsettings.json` under `Jwt:Expire` provided hours.
