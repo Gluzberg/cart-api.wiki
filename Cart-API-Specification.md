@@ -1,9 +1,9 @@
 [Create New Cart](#post)
 
-## Authorization
-For all of the below call a Bearer Token produced [Token API](https://github.com/Gluzberg/cart-api/wiki/Token-API-Specification) by is required.
+# Authorization 
+All of the below calls require a Bearer Token produced [Token API](https://github.com/Gluzberg/cart-api/wiki/Token-API-Specification).
 
-## API Calls
+# API Calls 
 
 **<a name="post">Create New Cart</a>**
 ----
