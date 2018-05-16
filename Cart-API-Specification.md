@@ -137,7 +137,7 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
   {
 	"cartid" : "70107471-b9a9-4825-be91-9529e73845e2",
 	"products": [ 
-		{ "productid" : "c4f4026b-719e-499d-9563-1afdefdeb5b7", "amount" : -7 } ,
+		{ "productid" : "c4f4026b-719e-499d-9563-1afdefdeb5b7", "amount" : 7 } ,
 		{ "productid" : "c4f4026b-719e-499d-9563-1afdefdeb5b1", "amount" : 12 }
 	]
   }
