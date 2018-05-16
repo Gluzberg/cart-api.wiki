@@ -37,14 +37,14 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** `200 OK` <br />
     **Content:** `{ id : Guid, products: []" }`
  
 * **Error Response:**
 
-  * **Code:** 401 UNAUTHORIZED <br />
+  * **Code:** `401 UNAUTHORIZED` <br />
 
-  * **Code:** 400 BAD REQUEST <br />
+  * **Code:** `400 BAD REQUEST` <br />
     **Content:** `{ "message": "MissingCart" }`
 
 * **Sample Call:** 
@@ -84,14 +84,14 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** `200 OK` <br />
     **Content:** `{ id : Guid, products: []" }`
  
 * **Error Response:**
 
-  * **Code:** 401 UNAUTHORIZED <br />
+  * **Code:** `401 UNAUTHORIZED` <br />
 
-  * **Code:** 400 BAD REQUEST <br />
+  * **Code:** `400 BAD REQUEST` <br />
     **Content:** `{ "message": "ExistingCart" }`
 
 * **Sample Call:** 
@@ -125,14 +125,14 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** `200 OK` <br />
     **Content:** `{ id : Guid, products: []" }`
  
 * **Error Response:**
 
-  * **Code:** 401 UNAUTHORIZED <br />
+  * **Code:** `401 UNAUTHORIZED` <br />
 
-  * **Code:** 400 BAD REQUEST <br />
+  * **Code:** `400 BAD REQUEST` <br />
     **Content:** `{ "message": "MissingCart" }`
 
 * **Sample Call:** 
@@ -174,14 +174,14 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** `200 OK` <br />
     **Content:** `{ id : Guid, products: []" }`
  
 * **Error Response:**
 
-  * **Code:** 401 UNAUTHORIZED <br />
+  * **Code:** `401 UNAUTHORIZED` <br />
 
-  * **Code:** 400 BAD REQUEST <br />
+  * **Code:** `400 BAD REQUEST` <br />
     **Content:** `{ "message": "MissingCart" }`
 
 * **Sample Call:** 
