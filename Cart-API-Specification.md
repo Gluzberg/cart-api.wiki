@@ -45,7 +45,7 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
   * **Code:** `401 UNAUTHORIZED` <br />
 
   * **Code:** `400 BAD REQUEST` <br />
-    **Content:** `{ "message": "MissingCart" }`
+    **Content:** `{ "message": "Cart with the specified ID does not exist" }`
 
 * **Sample Call:** 
   
@@ -92,7 +92,10 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
   * **Code:** `401 UNAUTHORIZED` <br />
 
   * **Code:** `400 BAD REQUEST` <br />
-    **Content:** `{ "message": "ExistingCart" }`
+    **Content:** `{ "message": "Cart with the specified ID already exist" }`
+
+  * **Code:** `400 BAD REQUEST` <br />
+    **Content:** `{ "message": "Data storage error had occurred" }`
 
 * **Sample Call:** 
   
@@ -133,7 +136,10 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
   * **Code:** `401 UNAUTHORIZED` <br />
 
   * **Code:** `400 BAD REQUEST` <br />
-    **Content:** `{ "message": "MissingCart" }`
+    **Content:** `{ "message": "Cart with the specified ID does not exist" }`
+
+  * **Code:** `400 BAD REQUEST` <br />
+    **Content:** `{ "message": "Data storage error had occurred" }`
 
 * **Sample Call:** 
   
@@ -176,13 +182,16 @@ All of the below calls require a Bearer Token produced [Token API](https://githu
 
   * **Code:** `200 OK` <br />
     **Content:** `{ id : Guid, products: []" }`
- 
+
 * **Error Response:**
 
   * **Code:** `401 UNAUTHORIZED` <br />
 
   * **Code:** `400 BAD REQUEST` <br />
-    **Content:** `{ "message": "MissingCart" }`
+    **Content:** `{ "message": "Cart with the specified ID does not exist" }`
+
+  * **Code:** `400 BAD REQUEST` <br />
+    **Content:** `{ "message": "Data storage error had occurred" }`
 
 * **Sample Call:** 
   
