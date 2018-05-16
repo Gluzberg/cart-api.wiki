@@ -23,9 +23,10 @@
 
   * **Code:** `401 UNAUTHORIZED` <br />
 
-* **Sample Call:**
+* **Sample Call:** 
 
-  ```POST /api/token HTTP/1.1
+  ```
+  POST /api/token HTTP/1.1
   Content-Type: application/json
 
   {"username": "test_user@gmail.com", "password": "secret_password"}
